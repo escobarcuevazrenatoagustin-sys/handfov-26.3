@@ -3,8 +3,9 @@ package com.jxksfr.handfov.client;
 import net.fabricmc.api.ClientModInitializer;
 
 public class HandFOVClient implements ClientModInitializer {
-	@Override
-	public void onInitializeClient() {
-		// This entrypoint is suitable for setting up client-specific logic, such as rendering.
-	}
+    // Cambia este número: menor = mano más grande/cerca, mayor = más pequeña/lejos
+    public static final float HAND_FOV = 129.0f;
+
+    @Override
+    public void onInitializeClient() {}
 }
